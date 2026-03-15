@@ -1,0 +1,11 @@
+Date,Transaction ID,Gross Sales,Fees,Tax,Refunds,Notes
+2024-01-13,IP-001,120.00,3.12,8.40,0.00,Wynwood Weekend Market
+2024-01-13,IP-002,45.00,1.17,3.15,0.00,Wynwood Weekend Market
+2024-01-13,IP-003,65.00,1.69,4.55,0.00,Wynwood Weekend Market
+2024-02-17,IP-004,85.00,2.21,5.95,0.00,Coconut Grove Arts Festival
+2024-02-17,IP-005,38.00,0.99,2.66,0.00,Coconut Grove Arts Festival
+2024-02-17,IP-006,110.00,2.86,7.70,0.00,Coconut Grove Arts Festival
+2024-02-17,IP-007,55.00,1.43,3.85,0.00,Coconut Grove Arts Festival
+2024-03-09,IP-008,175.00,4.55,12.25,0.00,Miami Swim Week Pop-up
+2024-03-09,IP-009,90.00,2.34,6.30,0.00,Miami Swim Week Pop-up
+2024-03-09,IP-010,45.00,1.17,3.15,0.00,Miami Swim Week Pop-up

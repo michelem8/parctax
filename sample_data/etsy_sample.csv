@@ -1,0 +1,19 @@
+Date,Type,Title,Info,Currency,Amount,Fees & Taxes,Net
+"Jan 05, 2024",Sale,Dog Bandana Set,Order #1001,USD,25.00,-1.85,23.15
+"Jan 05, 2024",Shipping,Dog Bandana Set,Order #1001,USD,4.99,0.00,4.99
+"Jan 05, 2024",Tax,Dog Bandana Set,Order #1001,USD,1.75,0.00,1.75
+"Jan 12, 2024",Sale,Personalized Dog Collar,Order #1002,USD,38.00,-2.50,35.50
+"Jan 12, 2024",Shipping,Personalized Dog Collar,Order #1002,USD,5.99,0.00,5.99
+"Jan 12, 2024",Tax,Personalized Dog Collar,Order #1002,USD,2.66,0.00,2.66
+"Jan 20, 2024",Sale,Dog Bow Tie,Order #1003,USD,18.00,-1.50,16.50
+"Jan 20, 2024",Shipping,Dog Bow Tie,Order #1003,USD,3.99,0.00,3.99
+"Feb 03, 2024",Sale,Dog Bandana Set,Order #1004,USD,25.00,-1.85,23.15
+"Feb 03, 2024",Shipping,Dog Bandana Set,Order #1004,USD,4.99,0.00,4.99
+"Feb 14, 2024",Sale,Valentine Bandana Pack,Order #1005,USD,45.00,-2.95,42.05
+"Feb 14, 2024",Shipping,Valentine Bandana Pack,Order #1005,USD,6.99,0.00,6.99
+"Feb 14, 2024",Tax,Valentine Bandana Pack,Order #1005,USD,3.15,0.00,3.15
+"Feb 20, 2024",Refund,Dog Bow Tie,Order #1003,USD,-18.00,1.50,-16.50
+"Mar 01, 2024",Sale,Dog Collar Leather,Order #1006,USD,55.00,-3.35,51.65
+"Mar 01, 2024",Shipping,Dog Collar Leather,Order #1006,USD,7.99,0.00,7.99
+"Mar 15, 2024",Sale,Dog Bandana Set,Order #1007,USD,25.00,-1.85,23.15
+"Mar 15, 2024",Shipping,Dog Bandana Set,Order #1007,USD,4.99,0.00,4.99
